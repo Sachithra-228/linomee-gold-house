@@ -8,13 +8,13 @@
   from:  true when the post said "starting price".
 */
 window.LGH_CATEGORIES = [
-  { id: 'necklaces', name: 'Necklaces', si: 'මාල', img: 'assets/images/swirl-necklace.jpg' },
-  { id: 'chains', name: 'Chains', si: 'චේන්', img: 'assets/images/station-chain.jpg' },
-  { id: 'pendants', name: 'Pendants', si: 'පෙන්ඩන්', img: 'assets/images/flower-pendant.jpg' },
-  { id: 'bracelets', name: 'Bracelets & Bangles', si: 'වළලු', img: 'assets/images/leaf-cuff-bangle.jpg' },
-  { id: 'rings', name: 'Rings', si: 'මුදු', img: 'assets/images/blossom-ring.jpg' },
-  { id: 'sets', name: 'Earrings & Sets', si: 'කරාබු', img: 'assets/images/blossom-set.jpg' },
-  { id: 'custom', name: 'Custom Names', si: 'නම් මාල', img: 'assets/images/name-necklace.jpg' }
+  { id: 'necklaces', name: 'Necklaces', img: 'assets/images/swirl-necklace.jpg' },
+  { id: 'chains', name: 'Chains', img: 'assets/images/station-chain.jpg' },
+  { id: 'pendants', name: 'Pendants', img: 'assets/images/flower-pendant.jpg' },
+  { id: 'bracelets', name: 'Bracelets & Bangles', img: 'assets/images/leaf-cuff-bangle.jpg' },
+  { id: 'rings', name: 'Rings', img: 'assets/images/blossom-ring.jpg' },
+  { id: 'sets', name: 'Earrings & Sets', img: 'assets/images/blossom-set.jpg' },
+  { id: 'custom', name: 'Custom Names', img: 'assets/images/name-necklace.jpg' }
 ];
 
 window.LGH_PRODUCTS = [

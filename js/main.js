@@ -154,7 +154,7 @@
       <img src="${c.img}" alt="" loading="lazy" />
       <span class="cat__go"><svg width="18" height="18" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></span>
       <span class="cat__meta"><span class="cat__n">${String(i + 1).padStart(2, '0')} · ${n} pieces</span>
-      <span class="cat__name">${c.name}</span><span class="cat__si">${c.si}</span></span></button>`;
+      <span class="cat__name">${c.name}</span></span></button>`;
   }).join('');
   track.addEventListener('click', e => {
     const b = e.target.closest('.cat'); if (!b) return;

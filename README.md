@@ -28,7 +28,7 @@ python -m http.server 5173
 - Onyx `#0d0a07`, cocoa `#1c140e`, espresso `#2a1d14` (brand box brown)
 - 22K gold `#d4a64a`, highlight `#f0d48a`, deep gold `#9c7424`
 - Champagne `#f3e6cc`, ivory `#faf6ee` (shop section)
-- Fonts: Cormorant Garamond (display), Manrope (UI), Noto Serif Sinhala
+- Fonts: Cormorant Garamond (display), Manrope (UI)
 
 ## How ordering works
 
