@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Linomee Gold House | 22KT Gold Jewellery, Ganemulla</title>
+  <meta name="description" content="Linomee Gold House, Ganemulla: 22KT certified gold and silver jewellery. Necklaces, chains, pendants, bracelets, rings and custom name jewellery. Order on WhatsApp." />
+  <meta name="theme-color" content="#0d0a07" />
+  <meta property="og:title" content="Linomee Gold House | 22KT Gold Jewellery" />
+  <meta property="og:description" content="Gold and silver jewellery sellers and manufacturers in Ganemulla, Sri Lanka." />
+  <meta property="og:image" content="assets/images/showroom.jpg" />
+  <link rel="icon" type="image/png" href="assets/logo/favicon-64.png" />
+  <link rel="apple-touch-icon" href="assets/logo/apple-touch-icon.png" />
+  <link rel="preload" as="image" href="assets/logo/lg-g.png" />
+  <link rel="preload" as="image" href="assets/logo/lg-l.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Manrope:wght@300;400;500;600;700&family=Noto+Serif+Sinhala:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="is-loading">
+
+  <!-- ============ PRELOADER ============ -->
+  <div class="loader" id="loader" aria-hidden="true">
+    <div class="loader__glow"></div>
+    <div class="loader__inner">
+      <!-- the real Linomee Gold House logo, split into layers so each part can animate -->
+      <div class="ll" id="ll">
+        <svg class="ll__ring" viewBox="0 0 120 120" aria-hidden="true">
+          <defs>
+            <linearGradient id="lgGold" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#9c7424" />
+              <stop offset=".45" stop-color="#f0d48a" />
+              <stop offset="1" stop-color="#b8892f" />
+            </linearGradient>
+          </defs>
+          <circle cx="60" cy="60" r="58" fill="none" stroke="url(#lgGold)" stroke-width=".5" />
+        </svg>
+        <img class="ll__l" src="assets/logo/lg-l.png" alt="" />
+        <img class="ll__g" src="assets/logo/lg-g.png" alt="" />
+        <span class="ll__shine"></span>
+        <img class="ll__d" src="assets/logo/lg-diamond.png" alt="" />
+        <svg class="ll__spark" viewBox="0 0 40 40" aria-hidden="true"><path d="M20 0 22.6 17.4 40 20 22.6 22.6 20 40 17.4 22.6 0 20 17.4 17.4Z" /></svg>
+        <!-- letters of "LINOMEE GOLD HOUSE" are added here by main.js -->
+      </div>
+      <div class="loader__meta">
+        <span class="loader__tag">22KT Certified · Ganemulla</span>
+        <span class="loader__count"><span id="loaderCount">0</span>%</span>
+      </div>
+      <div class="loader__bar"><span id="loaderBar"></span></div>
+    </div>
+    <div class="loader__curtain loader__curtain--top"></div>
+    <div class="loader__curtain loader__curtain--bottom"></div>
+  </div>
+
+  <div class="progress" id="progress"></div>
+  <div class="cursor" id="cursor"><span></span></div>
+
+  <!-- ============ HEADER ============ -->
+  <header class="header" id="header">
+    <a href="#top" class="brand" aria-label="Linomee Gold House home">
+      <img class="brand__mark-img" id="brandMark" src="assets/logo/mark-on-dark.png" alt="" width="375" height="294" />
+      <img class="brand__word-img" src="assets/logo/word-on-dark.png" alt="Linomee Gold House" width="376" height="41" />
+    </a>
+    <nav class="nav" id="nav" aria-label="Main">
+      <a href="#collections">Collections</a>
+      <a href="#shop">Shop</a>
+      <a href="#moments">Showroom</a>
+      <a href="#visit">Visit us</a>
+    </nav>
+    <div class="header__actions">
+      <a class="icon-btn hide-sm" href="tel:+94333139266" aria-label="Call the shop">
+        <svg viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>
+      </a>
+      <button class="icon-btn cart-btn" id="cartOpen" aria-label="Open shopping bag">
+        <svg viewBox="0 0 24 24"><path d="M6 7h12l-1 13H7L6 7Zm3 0a3 3 0 0 1 6 0" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
+        <span class="cart-btn__count" id="cartCount">0</span>
+      </button>
+      <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="hero">
+      <canvas class="hero__dust" id="dust"></canvas>
+      <div class="hero__glow"></div>
+
+      <div class="hero__copy">
+        <p class="eyebrow reveal-up"><span class="dot"></span> Ganemulla · Sri Lanka · 22KT Certified</p>
+        <h1 class="hero__title">
+          <span class="line"><span>Gold that</span></span>
+          <span class="line"><span><em class="gold-text">carries</em> your</span></span>
+          <span class="line"><span>story.</span></span>
+        </h1>
+        <p class="hero__lead reveal-up">Gold and silver jewellery from Linomee Gold House, sellers and manufacturers in Ganemulla. Chains, pendants, bangles and custom name pieces, ready to order on WhatsApp.</p>
+        <div class="hero__cta reveal-up">
+          <a href="#shop" class="btn btn--gold magnetic"><span>Shop the collection</span></a>
+          <a href="https://wa.me/94742796424" target="_blank" rel="noopener" class="btn btn--ghost magnetic"><span>WhatsApp us</span></a>
+        </div>
+        <div class="hero__stats reveal-up">
+          <div><strong data-count="139" data-suffix="K">0</strong><span>Facebook family</span></div>
+          <div><strong data-count="86" data-suffix="%">0</strong><span>Recommend us</span></div>
+          <div><strong data-count="22" data-suffix="KT">0</strong><span>Certified gold</span></div>
+        </div>
+      </div>
+
+      <div class="hero__stage" id="heroStage">
+        <div class="arch">
+          <video class="arch__video" src="assets/videos/hero-loop.mp4" poster="assets/videos/hero-poster.jpg" autoplay muted loop playsinline preload="auto"></video>
+          <div class="arch__shine"></div>
+        </div>
+        <div class="arch-ring"></div>
+        <figure class="float-card fc-1" data-depth="0.6"><img src="assets/images/clover-onyx-pendant.jpg" alt="Clover pendant" /></figure>
+        <figure class="float-card fc-2" data-depth="1.1"><img src="assets/images/sunburst-earrings.jpg" alt="Sunburst earrings" /></figure>
+        <figure class="float-card fc-3" data-depth="0.8"><img src="assets/images/blossom-ring.jpg" alt="Blossom cuff ring" /></figure>
+        <figure class="float-card fc-4" data-depth="1.4"><img src="assets/images/emerald-ring.jpg" alt="Emerald ring" /></figure>
+        <div class="hero__badge">
+          <svg viewBox="0 0 200 200"><defs><path id="circ" d="M100,100 m-78,0 a78,78 0 1,1 156,0 a78,78 0 1,1 -156,0" /></defs>
+            <text><textPath href="#circ">22KT CERTIFIED GOLD ✦ LINOMEE GOLD HOUSE ✦ GANEMULLA ✦ </textPath></text></svg>
+          <span><img src="assets/logo/mark-on-dark.png" alt="" /></span>
+        </div>
+      </div>
+
+      <a href="#scatter" class="scroll-cue" aria-label="Scroll down"><span></span>Scroll</a>
+    </section>
+
+    <!-- ============ MARQUEE ============ -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <span>22KT Certified</span><i>✦</i><span>Gold &amp; Silver</span><i>✦</i><span>Sellers &amp; Manufacturers</span><i>✦</i><span>Custom Name Jewellery</span><i>✦</i><span>Ganemulla, Sri Lanka</span><i>✦</i>
+        <span>22KT Certified</span><i>✦</i><span>Gold &amp; Silver</span><i>✦</i><span>Sellers &amp; Manufacturers</span><i>✦</i><span>Custom Name Jewellery</span><i>✦</i><span>Ganemulla, Sri Lanka</span><i>✦</i>
+      </div>
+    </div>
+
+    <!-- ============ SCATTER → GRID ============ -->
+    <section class="scatter" id="scatter">
+      <div class="scatter__pin">
+        <div class="scatter__head">
+          <p class="eyebrow">The collection, in motion</p>
+          <h2 class="display">Every piece finds <em class="gold-text">its place.</em></h2>
+          <p class="muted">Keep scrolling and watch them land.</p>
+        </div>
+        <div class="scatter__field" id="scatterField"></div>
+      </div>
+    </section>
+
+    <!-- ============ COLLECTIONS (horizontal) ============ -->
+    <section class="collections" id="collections">
+      <div class="collections__pin">
+        <div class="collections__intro">
+          <p class="eyebrow">Collections</p>
+          <h2 class="display">Shop by <em class="gold-text">category</em></h2>
+          <p class="muted">Swipe through and tap a category to shop it.</p>
+        </div>
+        <div class="collections__track" id="collectionsTrack"></div>
+      </div>
+    </section>
+
+    <!-- ============ SPOTLIGHT ============ -->
+    <section class="spotlight" id="spotlight">
+      <div class="spotlight__pin">
+        <div class="spotlight__text">
+          <p class="eyebrow">Signature pieces</p>
+          <div class="spotlight__items" id="spotText"></div>
+          <div class="spotlight__dots" id="spotDots"></div>
+        </div>
+        <div class="spotlight__stack" id="spotStack"></div>
+      </div>
+    </section>
+
+    <!-- ============ SHOP ============ -->
+    <section class="shop" id="shop">
+      <div class="shop__head">
+        <div>
+          <p class="eyebrow">The shop</p>
+          <h2 class="display">Find your <em class="gold-text">gold.</em></h2>
+        </div>
+        <p class="shop__note">Prices are indicative and follow the daily gold rate. Add pieces to your bag and we confirm the final price and weight on WhatsApp before you pay.</p>
+      </div>
+      <div class="shop__tools">
+        <div class="chips" id="chips" role="tablist" aria-label="Filter by category"></div>
+        <div class="shop__right">
+          <label class="search"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="m16 16 4 4" stroke="currentColor" stroke-width="1.6"/></svg><input id="search" type="search" placeholder="Search jewellery" aria-label="Search jewellery" /></label>
+          <select id="sort" aria-label="Sort products">
+            <option value="featured">Featured</option>
+            <option value="low">Price: low to high</option>
+            <option value="high">Price: high to low</option>
+            <option value="az">Name A–Z</option>
+          </select>
+        </div>
+      </div>
+      <div class="grid" id="grid"></div>
+      <p class="empty" id="empty" hidden>No pieces match that search. Try another word, or <a href="https://wa.me/94742796424" target="_blank" rel="noopener">ask us on WhatsApp</a>.</p>
+    </section>
+
+    <!-- ============ PROMISE ============ -->
+    <section class="promise" id="promise">
+      <div class="promise__bg" aria-hidden="true">22KT</div>
+      <p class="eyebrow">The Linomee promise</p>
+      <h2 class="display">Trust, purity <em class="gold-text">&amp; value.</em></h2>
+      <div class="promise__cards">
+        <article class="pcard">
+          <span class="pcard__n">01</span>
+          <h3>22KT certified gold</h3>
+          <p>Our gold is 22 carat and certified, so you know exactly what you are wearing and what you are paying for.</p>
+        </article>
+        <article class="pcard">
+          <span class="pcard__n">02</span>
+          <h3>Made by manufacturers</h3>
+          <p>We make jewellery as well as sell it. That means more designs, fair prices and pieces we can adjust for you.</p>
+        </article>
+        <article class="pcard">
+          <span class="pcard__n">03</span>
+          <h3>Custom name pieces</h3>
+          <p>Send us a name on WhatsApp and we will hand-cut it in gold script. It makes a gift they will wear every day.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ MOMENTS (reels) ============ -->
+    <section class="moments" id="moments">
+      <div class="moments__copy">
+        <p class="eyebrow">From our showroom</p>
+        <h2 class="display">Real customers.<br /><em class="gold-text">Real gold.</em></h2>
+        <p class="muted">Gifts for mothers, first chains and happy faces. See more moments from our Ganemulla showroom on our socials.</p>
+        <div class="socials">
+          <a href="https://www.facebook.com/LinomeeGoldHouse/" target="_blank" rel="noopener" class="social"><svg viewBox="0 0 24 24"><path d="M14 8h3V4h-3a4 4 0 0 0-4 4v2H8v4h2v8h4v-8h3l1-4h-4V8z"/></svg><span>Facebook<small>139K followers</small></span></a>
+          <a href="https://www.tiktok.com/@linomee_gold_house_" target="_blank" rel="noopener" class="social"><svg viewBox="0 0 24 24"><path d="M16 3c.4 2.3 1.9 3.9 4 4.1v3.3a7.6 7.6 0 0 1-4-1.2V15a6 6 0 1 1-6-6v3.3A2.7 2.7 0 1 0 12.7 15V3H16z"/></svg><span>TikTok<small>#linomeegoldhouse</small></span></a>
+          <a href="https://www.instagram.com/linomigoldhouse/" target="_blank" rel="noopener" class="social"><svg viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="17.3" cy="6.7" r="1.2"/></svg><span>Instagram<small>@linomigoldhouse</small></span></a>
+        </div>
+      </div>
+      <div class="phones">
+        <div class="phone phone--a"><video src="assets/videos/reel1-web.mp4" poster="assets/videos/reel1-poster.jpg" muted loop playsinline preload="none" data-autoplay></video></div>
+        <div class="phone phone--b"><video src="assets/videos/reel3-web.mp4" poster="assets/videos/reel3-poster.jpg" muted loop playsinline preload="none" data-autoplay></video></div>
+      </div>
+    </section>
+
+    <!-- ============ VISIT ============ -->
+    <section class="visit" id="visit">
+      <div class="visit__img"><img src="assets/images/showroom.jpg" alt="Inside the Linomee Gold House showroom" loading="lazy" /></div>
+      <div class="visit__info">
+        <p class="eyebrow">Visit the showroom</p>
+        <h2 class="display">Come see it <em class="gold-text">shine.</em></h2>
+        <ul class="contact">
+          <li><span>Address</span><p>370/1H, Kadawatha–Ganemulla Road,<br />Ganemulla, Sri Lanka<br /><small>Next to the Bank of Ceylon</small></p></li>
+          <li><span>Phone</span><p><a href="tel:+94333139266">033 313 9266</a></p></li>
+          <li><span>WhatsApp</span><p><a href="https://wa.me/94742796424" target="_blank" rel="noopener">+94 74 279 6424</a></p></li>
+          <li><span>Email</span><p><a href="mailto:dgayan9@gmail.com">dgayan9@gmail.com</a></p></li>
+        </ul>
+        <div class="visit__cta">
+          <a class="btn btn--gold magnetic" target="_blank" rel="noopener" href="https://www.google.com/maps/place/linomi+gold+house/data=!4m2!3m1!1s0x3ae2f9111d139d53:0xaa95afb8b990813"><span>Get directions</span></a>
+          <a class="btn btn--ghost magnetic" href="tel:+94333139266"><span>Call now</span></a>
+        </div>
+      </div>
+      <div class="visit__map">
+        <iframe title="Linomee Gold House on Google Maps" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+          src="https://maps.google.com/maps?q=Linomee%20Gold%20House%2C%20370%2F1H%20Kadawatha-Ganemulla%20Rd%2C%20Ganemulla&z=16&output=embed"></iframe>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="footer__big" aria-hidden="true">Linomee</div>
+    <div class="footer__row">
+      <div>
+        <a href="#top" class="brand brand--footer" aria-label="Linomee Gold House home"><img src="assets/logo/logo-full-on-dark.png" alt="Linomee Gold House" width="376" height="327" loading="lazy" /></a>
+        <p class="muted">Gold and silver jewellery sellers and manufacturers. Ganemulla, Sri Lanka.</p>
+      </div>
+      <nav class="footer__links" aria-label="Footer">
+        <a href="#collections">Collections</a><a href="#shop">Shop</a><a href="#moments">Showroom</a><a href="#visit">Visit us</a>
+      </nav>
+      <div class="footer__social">
+        <a href="https://www.facebook.com/LinomeeGoldHouse/" target="_blank" rel="noopener">Facebook</a>
+        <a href="https://www.tiktok.com/@linomee_gold_house_" target="_blank" rel="noopener">TikTok</a>
+        <a href="https://www.instagram.com/linomigoldhouse/" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://wa.me/94742796424" target="_blank" rel="noopener">WhatsApp</a>
+      </div>
+    </div>
+    <p class="footer__fine">© <span id="year"></span> Linomee Gold House. Prices shown are indicative and change with the daily gold rate; the final price is confirmed before payment.</p>
+  </footer>
+
+  <!-- ============ FLOATING WHATSAPP ============ -->
+  <a class="wa-float" href="https://wa.me/94742796424" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+    <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7a11.5 11.5 0 0 1-4.5-4c-.4-.5-1-1.6-1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c0 .2.1.4 0 .6l-.4.6-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.5.3.1.1.1.7-.1 1.3Z"/></svg>
+  </a>
+
+  <!-- ============ QUICK VIEW ============ -->
+  <div class="modal" id="modal" aria-hidden="true">
+    <div class="modal__backdrop" data-close></div>
+    <div class="modal__panel" role="dialog" aria-modal="true" aria-labelledby="qvName">
+      <button class="modal__close" data-close aria-label="Close">×</button>
+      <div class="modal__img"><img id="qvImg" alt="" /></div>
+      <div class="modal__body">
+        <p class="eyebrow" id="qvCat"></p>
+        <h3 id="qvName"></h3>
+        <p class="modal__price" id="qvPrice"></p>
+        <p class="muted" id="qvDesc"></p>
+        <div class="qty" aria-label="Quantity">
+          <button type="button" id="qvMinus" aria-label="Decrease">−</button><span id="qvQty">1</span><button type="button" id="qvPlus" aria-label="Increase">+</button>
+        </div>
+        <div class="modal__cta">
+          <button class="btn btn--gold" id="qvAdd"><span>Add to bag</span></button>
+          <a class="btn btn--ghost" id="qvAsk" target="_blank" rel="noopener"><span>Ask on WhatsApp</span></a>
+        </div>
+        <p class="tiny">Weight, length and size are confirmed with you on WhatsApp.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============ CART DRAWER ============ -->
+  <aside class="drawer" id="drawer" aria-hidden="true" aria-label="Shopping bag">
+    <div class="drawer__backdrop" data-close-cart></div>
+    <div class="drawer__panel">
+      <div class="drawer__head">
+        <h3>Your bag <span id="bagCount"></span></h3>
+        <button class="modal__close" data-close-cart aria-label="Close bag">×</button>
+      </div>
+      <div class="drawer__steps"><span class="is-on" data-step-label="1">1 · Bag</span><span data-step-label="2">2 · Details</span></div>
+
+      <div class="drawer__step" data-step="1">
+        <ul class="bag" id="bag"></ul>
+        <div class="bag-empty" id="bagEmpty">
+          <p>Your bag is empty.</p>
+          <a href="#shop" class="btn btn--ghost" data-close-cart><span>Browse jewellery</span></a>
+        </div>
+        <div class="drawer__foot" id="bagFoot">
+          <div class="totals">
+            <div><span>Indicative total</span><strong id="subtotal">Rs. 0</strong></div>
+            <p class="tiny" id="onRequestNote" hidden></p>
+          </div>
+          <button class="btn btn--gold btn--block" id="toDetails"><span>Continue to checkout</span></button>
+        </div>
+      </div>
+
+      <form class="drawer__step checkout" data-step="2" id="checkout" hidden novalidate>
+        <label>Full name<input name="name" required autocomplete="name" /></label>
+        <label>Phone number<input name="phone" required inputmode="tel" autocomplete="tel" placeholder="07X XXX XXXX" /></label>
+        <fieldset>
+          <legend>How would you like it?</legend>
+          <label class="radio"><input type="radio" name="method" value="Store pickup (Ganemulla)" checked /> <span>Pick up at the Ganemulla showroom</span></label>
+          <label class="radio"><input type="radio" name="method" value="Delivery" /> <span>Deliver to my address</span></label>
+        </fieldset>
+        <label class="addr" hidden>Delivery address<textarea name="address" rows="2" autocomplete="street-address"></textarea></label>
+        <label>Notes (name for custom pieces, size, length)<textarea name="notes" rows="2"></textarea></label>
+        <p class="tiny">When you tap the button, WhatsApp opens with your order typed out. Send it and we will reply with the final price, weight and payment options. Nothing is charged on this website.</p>
+        <div class="checkout__btns">
+          <button type="button" class="btn btn--ghost" id="backToBag"><span>Back</span></button>
+          <button type="submit" class="btn btn--gold"><span>Send order on WhatsApp</span></button>
+        </div>
+      </form>
+    </div>
+  </aside>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+  <script src="js/products.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
