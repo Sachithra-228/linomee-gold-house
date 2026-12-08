@@ -13,6 +13,7 @@
   <link rel="apple-touch-icon" href="assets/logo/apple-touch-icon.png" />
   <link rel="preload" as="image" href="assets/logo/lg-g.png" />
   <link rel="preload" as="image" href="assets/logo/lg-l.png" />
+  <link rel="preload" as="image" href="assets/images/showroom-hero.jpg" imagesrcset="assets/images/showroom-hero-m.jpg 1100w, assets/images/showroom-hero.jpg 2400w" imagesizes="100vw" fetchpriority="high" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Manrope:wght@300;400;500;600;700&family=Noto+Serif+Sinhala:wght@400;600&display=swap" rel="stylesheet" />
@@ -83,6 +84,10 @@
   <main id="top">
     <!-- ============ HERO ============ -->
     <section class="hero" id="hero">
+      <div class="hero__bg" aria-hidden="true">
+        <img src="assets/images/showroom-hero.jpg" srcset="assets/images/showroom-hero-m.jpg 1100w, assets/images/showroom-hero.jpg 2400w" sizes="100vw" alt="" width="2400" height="1422" fetchpriority="high" decoding="async" />
+      </div>
+      <div class="hero__shade" aria-hidden="true"></div>
       <canvas class="hero__dust" id="dust"></canvas>
       <div class="hero__glow"></div>
 

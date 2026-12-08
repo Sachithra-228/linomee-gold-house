@@ -510,7 +510,8 @@
 
   function heroIntro() {
     const tl = gsap.timeline();
-    tl.from('.hero__title .line > span', { yPercent: 115, rotate: 4, duration: 1.3, ease: 'expo.out', stagger: .12 })
+    tl.fromTo('.hero__bg img', { scale: 1.22, opacity: 0 }, { scale: 1.06, opacity: 1, duration: 2.6, ease: 'expo.out' }, 0)
+      .from('.hero__title .line > span', { yPercent: 115, rotate: 4, duration: 1.3, ease: 'expo.out', stagger: .12 }, 0)
       .to('.hero .reveal-up', { opacity: 1, y: 0, duration: 1, ease: 'power3.out', stagger: .1 }, .2)
       .from('.arch', { clipPath: 'inset(100% 0 0 0 round 999px 999px 24px 24px)', duration: 1.5, ease: 'expo.inOut' }, 0)
       .from('.arch-ring', { scale: .6, opacity: 0, duration: 1.6, ease: 'expo.out' }, .3)
@@ -528,6 +529,7 @@
       const x = e.clientX / innerWidth - .5, y = e.clientY / innerHeight - .5;
       cards.forEach(c => { const d = +c.dataset.depth; gsap.to(c, { x: x * 50 * d, y: y * 40 * d, duration: 1.2, ease: 'power3.out' }); });
       gsap.to('.arch', { rotateY: x * 8, rotateX: -y * 8, duration: 1.2, ease: 'power3.out', transformPerspective: 900 });
+      gsap.to('.hero__bg', { x: x * -24, y: y * -16, duration: 1.6, ease: 'power3.out' });
     });
   }
 
@@ -557,7 +559,8 @@
       .to('.fc-4', { xPercent: 280, yPercent: 200, rotate: -35 }, 0)
       .to('.arch', { scale: 1.18, yPercent: 10 }, 0)
       .to('.hero__copy', { yPercent: -25, opacity: 0 }, 0)
-      .to('.hero__badge', { rotate: 180, scale: .6, opacity: 0 }, 0);
+      .to('.hero__badge', { rotate: 180, scale: .6, opacity: 0 }, 0)
+      .to('.hero__bg img', { yPercent: 14, scale: 1.16, ease: 'none' }, 0);
 
     /* scatter → land in a frame around the headline */
     const cards = $$('.s-card', field);
