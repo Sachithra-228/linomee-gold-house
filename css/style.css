@@ -375,7 +375,12 @@ body::after {
 .footer__row { display: grid; grid-template-columns: 1.4fr 1fr 1fr; gap: 30px; padding-top: 34px; border-top: 1px solid var(--line); }
 .footer__links, .footer__social { display: flex; flex-direction: column; gap: 10px; }
 .footer__links a:hover, .footer__social a:hover { color: var(--gold-hi); }
-.footer__fine { margin-top: 40px; font-size: .78rem; color: var(--muted); }
+.footer__base { margin-top: 40px; padding-top: 22px; border-top: 1px solid rgba(212,166,74,.14); display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 10px 32px; padding-right: 84px; }
+@media (max-width: 768px) { .footer__base { padding-right: 0; padding-bottom: 64px; } }
+.footer__fine { flex: 1 1 420px; font-size: .78rem; color: var(--muted); }
+.footer__credit { font-size: .72rem; letter-spacing: .16em; text-transform: uppercase; color: var(--muted); white-space: nowrap; }
+.footer__credit a { color: var(--gold-hi); background: linear-gradient(currentColor, currentColor) 0 100% / 0 1px no-repeat; padding-bottom: 2px; transition: background-size .45s var(--ease), color .3s; }
+.footer__credit a:hover { color: #fff1c4; background-size: 100% 1px; }
 
 /* ---------- WhatsApp float ---------- */
 .wa-float { position: fixed; right: 22px; bottom: 22px; z-index: 95; width: 58px; height: 58px; border-radius: 50%; display: grid; place-items: center; background: var(--gold-grad); box-shadow: 0 14px 34px -10px rgba(212,166,74,.75), inset 0 1px 0 rgba(255,255,255,.45), inset 0 -2px 6px rgba(120,80,20,.35); overflow: visible; transition: transform .4s var(--ease), box-shadow .4s var(--ease); }
